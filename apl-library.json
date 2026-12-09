@@ -1,20 +1,20 @@
 {
-  "name": "tm1py",
-  "package": "TM1py",
-  "version": "1.0.0",
-  "title": "مكتبة tm1py — مكتبة TM1py للغة APL للغة APL",
-  "description": "مكتبة TM1py للغة APL. كلمات عربية للغة APL تلف حزمة TM1py.",
-  "entry": "tm1py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "TM1py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tm1py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tm1py"
+ "name": "tm1py",
+ "package": "TM1py",
+ "version": "1.0.0",
+ "title": "مكتبة tm1py للغة APL",
+ "description": "مكتبة TM1py للغة APL. كلمات عربية للغة APL تلف حزمة TM1py.",
+ "entry": "tm1py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "TM1py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tm1py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tm1py"
 }
