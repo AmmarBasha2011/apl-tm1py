@@ -3,7 +3,7 @@
  "package": "TM1py",
  "version": "1.0.0",
  "title": "مكتبة tm1py للغة APL",
- "description": "مكتبة TM1py للغة APL. كلمات عربية للغة APL تلف حزمة TM1py.",
+ "description": "التحكّم بخوادم TM1 بأسماء عربية: المكعبات والعمليات.",
  "entry": "tm1py_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
